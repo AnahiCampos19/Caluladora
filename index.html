@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aplicación Interactiva</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navegación -->
+  <nav>
+    <ul>
+      <li><a href="#tarjetas">Crear Tarjetas</a></li>
+      <li><a href="#calculadora">Calculadora</a></li>
+      <li><a href="#frases">Frases Aleatorias</a></li>
+      <li><a href="#tareas">Lista de Tareas</a></li>
+    </ul>
+  </nav>
+
+  <!-- Crear Tarjetas -->
+  <section id="tarjetas">
+    <h1>Crear Tarjetas</h1>
+    <input type="text" id="nombre" placeholder="Nombre">
+    <input type="number" id="edad" placeholder="Edad">
+    <textarea id="descripcion" placeholder="Descripción"></textarea>
+    <button id="crearTarjeta">Crear Tarjeta</button>
+    <div id="tarjetasList"></div>
+  </section>
+
+  <!-- Calculadora Básica -->
+  <section id="calculadora">
+    <h1>Calculadora Básica</h1>
+    <input type="number" id="num1" placeholder="Primer número">
+    <input type="number" id="num2" placeholder="Segundo número">
+    <select id="operacion">
+      <option value="suma">Suma</option>
+      <option value="resta">Resta</option>
+      <option value="multiplicacion">Multiplicación</option>
+      <option value="division">División</option>
+    </select>
+    <button id="calcular">Calcular</button>
+    <p id="resultado">Resultado: </p>
+  </section>
+
+  <!-- Generador de Frases -->
+  <section id="frases">
+    <h1>Generador de Frases</h1>
+    <button id="generar">Generar Frase</button>
+    <p id="frase">Haz clic en el botón para ver una frase.</p>
+  </section>
+
+  <!-- Lista de Tareas -->
+  <section id="tareas">
+    <h1>Lista de Tareas</h1>
+    <input type="text" id="tareaInput" placeholder="Nueva tarea">
+    <button id="agregarTarea">Agregar</button>
+    <ul id="listaTareas"></ul>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2024 Aplicación Interactiva. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
